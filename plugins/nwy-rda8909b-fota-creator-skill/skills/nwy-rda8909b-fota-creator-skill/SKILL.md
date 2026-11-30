@@ -1,6 +1,10 @@
-# RDA8909B 平台 FOTA 差分包制作 Skill
+---
+name: nwy-rda8909b-fota-creator-skill
+description: RDA8909B 平台 FOTA 差分包制作：从版本服务器取旧固件、配编译新固件、make_fota.py 生成差分升级包(.pack)，含选源规则（full 禁入/裸底版本）、临时版日期标签、正反向归档与 filebridge 取件桥自检注册。用于用户要求"做fota""制作fota包""差分包""升级包"时。
+developer: mengxiangrui (mengxiangrui@neoway.com)
+---
 
-开发者: mengxiangrui
+# RDA8909B 平台 FOTA 差分包制作 Skill
 
 制作 N25-EU-NIC 的 FOTA 差分升级包(.pack)：从版本服务器取旧固件 → 配新固件 → make_fota.py 制包 → 报告。产出供 FOTA 升级测试/交付客户。
 
