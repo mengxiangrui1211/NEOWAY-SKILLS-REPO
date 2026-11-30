@@ -1,0 +1,3 @@
+fota_creator2.exe --lod E:\8909B\india\003\8909b_dualmode_modem_N25_india_V3_debug_flash.lod,E:\8909B\india\004\8909b_dualmode_modem_N25_india_V3_debug_flash.lod,0x10000,32 E:\8909B\india\003-004.pack
+
+

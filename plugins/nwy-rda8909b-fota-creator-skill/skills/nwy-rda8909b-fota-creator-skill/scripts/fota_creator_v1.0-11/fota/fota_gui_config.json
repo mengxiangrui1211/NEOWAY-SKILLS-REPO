@@ -1,0 +1,9 @@
+{
+  "mode": "base",
+  "creator": "fota_creator2.exe",
+  "offset": "0x10000",
+  "chunk": "32",
+  "out_dir": "G:/N25-EU-NIC/TOOLS/fota_creator_v1.0-11/fota",
+  "prefix_base": "N25-R04-STDOPEN_NIC",
+  "prefix_app": "N25-R04-STDOPEN_NIC_APP"
+}
