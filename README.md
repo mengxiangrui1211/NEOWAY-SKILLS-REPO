@@ -12,6 +12,7 @@ Neoway 标准模组项目团队技能包分发仓库，由 mengxiangrui 发布�
 <!-- SKILLS:BEGIN 由 AICom 发布时自动更新，勿手工编辑 -->
 | 技能包 | 版本 | 说明 | 更新时间 |
 | --- | --- | --- | --- |
+| nwy-version-archive-skill | v1.0.0 | 通用版本归档：把编译产物全套归档到版本流转服务器（version/app/others/fota 规范目录），经 filebridge put_files 写入并回读验证。项目差异（平台/路径/命名/版本来源）由 config.yaml 配置，新项目加条目即用。用于用户说"版本归档""归档版本""提测归档""版本上传"时。 | 2026/12/1 |
 | nwy-rda8909b-fota-creator-skill | v1.0.1 | RDA8909B 平台 FOTA 差分包制作：从版本服务器取旧固件、配编译新固件、make_fota.py 生成差分升级包(.pack)，含选源规则（full 禁入/裸底版本）、临时版日期标签、正反向归档与 filebridge 取件桥自检注册。用于用户要求"做fota""制作fota包""差分包""升级包"时。 | 2026/11/30 |
 | nwy-ec626-build-skill | v1.0.0 | EC626 平台编译工具，支持固件、Bootloader、清理产物、Unilog 预解析的交互式编译，自动处理 build_nwy.bat 全部菜单项（数字选项目 / B / U / C / E）并弹出实时日志窗口，编译结束后自动终止 bat 进程树防止菜单死循环。项目列表每次运行时从当前分支 nwy_project/ 目录实时枚举，不维护任何静态项目清单（EC626 仓库多分支并存，写死的清单在别的分支必然失效），切换分支或新增项目目录后自动识别。用于用户要求"编译""构建""build" EC626/N306 项目时。 | 2026/10/19 |
 | nwy-git-commit-skill | v1.0.0 | 本公司 Git 代码提交入库流程（Gerrit）：git status 确认改动 → 展示拟 add 文件清单等用户确认 → git add → 按公司模板组织提交信息等用户确认 → git commit -F（绕开弹框）→ 用户确认后 git push origin HEAD:refs/for/<当前分支>。当用户说"提交""代码入库""入库""push""push gerrit""提交代码""推代码""推到 gerrit"，或明确授权提交时使用。编译副产物与本次功能无关的修改默认不 add。 | 2026/10/19 |

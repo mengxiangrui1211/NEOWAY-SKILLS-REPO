@@ -1,6 +1,6 @@
 {
   "marketplace": "NEOWAY-SKILLS-REPO",
-  "updated": "2026-11-30T11:43:16.625Z",
+  "updated": "2026-12-01T03:17:41.521Z",
   "skills": {
     "nwy-rda8909b-build-skill": {
       "name": "nwy-rda8909b-build-skill",
@@ -81,6 +81,14 @@
       "asset": "https://github.com/mengxiangrui1211/NEOWAY-SKILLS-REPO/releases/download/nwy-rda8909b-fota-creator-skill-v1.0.1/nwy-rda8909b-fota-creator-skill-1.0.1.zip",
       "sizeMB": 15.1,
       "updated": "2026-11-30T11:42:43.141Z"
+    },
+    "nwy-version-archive-skill": {
+      "name": "nwy-version-archive-skill",
+      "version": "1.0.0",
+      "description": "通用版本归档：把编译产物全套归档到版本流转服务器（version/app/others/fota 规范目录），经 filebridge put_files 写入并回读验证。项目差异（平台/路径/命名/版本来源）由 config.yaml 配置，新项目加条目即用。用于用户说\"版本归档\"\"归档版本\"\"提测归档\"\"版本上传\"时。",
+      "asset": "https://github.com/mengxiangrui1211/NEOWAY-SKILLS-REPO/releases/download/nwy-version-archive-skill-v1.0.0/nwy-version-archive-skill-1.0.0.zip",
+      "sizeMB": 0,
+      "updated": "2026-12-01T03:17:34.528Z"
     }
   }
 }

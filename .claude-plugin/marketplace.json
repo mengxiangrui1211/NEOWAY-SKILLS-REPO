@@ -53,6 +53,11 @@
       "name": "nwy-rda8909b-fota-creator-skill",
       "source": "./plugins/nwy-rda8909b-fota-creator-skill",
       "description": "RDA8909B 平台 FOTA 差分包制作：从版本服务器取旧固件、配编译新固件、make_fota.py 生成差分升级包(.pack)，含选源规则（full 禁入/裸底版本）、临时版日期标签、正反向归档与 filebridge 取件桥自检注册。用于用户要求\"做fota\"\"制作fota包\"\"差分包\"\"升级包\"时。"
+    },
+    {
+      "name": "nwy-version-archive-skill",
+      "source": "./plugins/nwy-version-archive-skill",
+      "description": "通用版本归档：把编译产物全套归档到版本流转服务器（version/app/others/fota 规范目录），经 filebridge put_files 写入并回读验证。项目差异（平台/路径/命名/版本来源）由 config.yaml 配置，新项目加条目即用。用于用户说\"版本归档\"\"归档版本\"\"提测归档\"\"版本上传\"时。"
     }
   ]
 }

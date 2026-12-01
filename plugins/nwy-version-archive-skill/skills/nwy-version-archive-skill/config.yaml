@@ -1,0 +1,31 @@
+# nwy-version-archive-skill 项目配置
+# 新项目归档只加一个条目即可；{ver}/{appver} 为版本标签占位符
+projects:
+
+  N25-EU-NIC:
+    platform: RDA8909B
+    desc: N25 EU NIC 定制项目（8909B 平台）
+    # 版本服务器根目录
+    base_dir: \\192.168.67.10\版本流转\1.提测版本\1.模块\01 功能模块BU\N25\open\N25-EU-NIC
+    # 版本子目录命名（放 base_dir 下）
+    dir_name: N25-R04-STDOPEN_NIC-{ver}
+    # version/ 放置的 full 整包改名（烧录整机用）
+    version_file: N25-R04-STDOPEN_NIC-{ver}.lod
+    # app/ 放置的 APP 改名
+    app_file: N25-R04-STDOPEN_NIC_APP-{appver}.lod
+    # 版本号代码来源（Step 1 核对用）
+    version_source:
+      base: at/ats/nwy_id/src/nwy_at_cmd_id.c (PRODUCT_VERSION)
+      app: toolpool/N25-EU-NIC/extapp.c (N25_EU_NIC_APP_VERSION)
+
+  # ===== 新项目照抄下面模板 =====
+  # <项目名>:
+  #   platform: <平台，如 RDA8909B / EC626>
+  #   desc: <一句话说明>
+  #   base_dir: <版本服务器根目录>
+  #   dir_name: <版本子目录命名，含 {ver} 占位>
+  #   version_file: <version/ 下改名模板，含 {ver}>
+  #   app_file: <app/ 下改名模板，含 {appver}>
+  #   version_source:
+  #     base: <底版本版本串的代码位置>
+  #     app: <APP版本串的代码位置>

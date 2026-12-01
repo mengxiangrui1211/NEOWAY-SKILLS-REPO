@@ -1,0 +1,5 @@
+{
+  "name": "nwy-version-archive-skill",
+  "version": "1.0.0",
+  "description": "通用版本归档：把编译产物全套归档到版本流转服务器（version/app/others/fota 规范目录），经 filebridge put_files 写入并回读验证。项目差异（平台/路径/命名/版本来源）由 config.yaml 配置，新项目加条目即用。用于用户说\"版本归档\"\"归档版本\"\"提测归档\"\"版本上传\"时。"
+}
